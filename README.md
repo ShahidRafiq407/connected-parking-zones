@@ -2,7 +2,7 @@
 
 ESP32 firmware for a two-zone parking system. Zone A reads entry and exit sensors and controls a servo gate. The design uses Firebase to share occupancy information with the second zone.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Connected Parking Zones guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/connected-parking-zones/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Connected Parking Zones guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/smart-parking-system/).
 
 **Stage** · Zone firmware
 
